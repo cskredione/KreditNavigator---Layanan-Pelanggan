@@ -1,0 +1,8 @@
+{
+  "name": "KreditNavigator - Portal Layanan \u0026 Call Center Resmi",
+  "description": "Pusat navigasi layanan resmi KreditNavigator, Call Center 24 jam, CS interaktif, dan panduan resmi cara membatalkan pinjaman dengan nomor kontak 081524873747.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

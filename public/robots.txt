@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Sitemap: https://kreditnavigator.id/sitemap.xml
+
+# Crawl-delay for optimal indexing
+Crawl-delay: 1
+
+# Specific target search keywords index priority
+# KreditNavigator
+# Call Center KreditNavigator
+# CS KreditNavigator
+# Cara Membatalkan Pinjaman KreditNavigator
